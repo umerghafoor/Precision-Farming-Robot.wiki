@@ -1,6 +1,6 @@
 # Setup Instructions
 
-## Directory structure
+## 1. Directory structure
 
 ```text
 └── Precision-Farming-Robot/
@@ -44,7 +44,7 @@
         └── utility.py
 ```
 
-## Hardware Setup
+## 2. Hardware Setup
 
 ### 1. **Motor Connection**
 
@@ -108,7 +108,7 @@
 
 Once all components are mounted, securely connected, and tested, your robot should be ready for further programming and functionality enhancements!
 
-## **Software Setup**
+## 3. **Software Setup**
 
 ### 1. **Install Required Software**
 
@@ -139,7 +139,7 @@ Once all components are mounted, securely connected, and tested, your robot shou
   - `Paho MQTT`: For MQTT communication.
   - `PyQt6`: For building the desktop GUI.
 
-## 2. **Upload Code to ESP32**
+### 2. **Upload Code to ESP32**
 
 - **Using Arduino IDE**
      If you're using Arduino IDE:
@@ -184,7 +184,7 @@ Ensure that the following settings are correctly configured:
 
 Once everything is uploaded and set up, the ESP32 will be ready to communicate with the MQTT broker, control the motors, and interact with the desktop application.
 
-## 3. **Desktop Application Setup**  
+### 3. **Desktop Application Setup**  
 
 - **PyQt6 Application**:
   - Open Application folder inside the main repo.
@@ -192,7 +192,7 @@ Once everything is uploaded and set up, the ESP32 will be ready to communicate w
   - Ensure the application is connected to the MQTT broker for sending control commands.  
   - Check the user interface for manual control options and task scheduling.  
 
-## 5. **Testing and Calibration**
+## 4. **Testing and Calibration**
 
 ### 1. **Initial Testing**
 
@@ -262,7 +262,7 @@ VIDEO_HEIGHT = 360  # Height of video feed
 - Test the calibration by running the system and checking if the servo motor and camera are correctly aligned and focused on the target area.
 - Fine-tune the image processing thresholds to make sure the weeds are detected accurately under different lighting conditions.
 
-## 6. **Troubleshooting**
+## 5. **Troubleshooting**
 
 - **Connection Issues**:  
 - Ensure the MQTT broker is running and accessible.  
