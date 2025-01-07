@@ -110,8 +110,6 @@ Once all components are mounted, securely connected, and tested, your robot shou
 
 ## **Software Setup**
 
-Here is the updated guide without the Flutter SDK:
-
 ### 1. **Install Required Software**
 
 - **Mosquitto MQTT Broker**:  
